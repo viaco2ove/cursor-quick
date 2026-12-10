@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 用户本地数据（收藏、使用记录）
+cursor_quick.json
+
+# 生成的光标方案与导入的集合包（含第三方版权文件，不入库）
+schemes/
+
+# 系统
+Thumbs.db
+.DS_Store
