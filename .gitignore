@@ -22,3 +22,6 @@ schemes/
 # 系统
 Thumbs.db
 .DS_Store
+
+# 测试产物
+test/
